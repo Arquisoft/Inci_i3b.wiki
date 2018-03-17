@@ -2,6 +2,7 @@
 - String agentName
 - String operatorID
 - String incidentID
+- String kind
 - String inciName
 - String description
 - String location
@@ -16,6 +17,8 @@ The name of the Agent that submitted the Incident.
 Unique ID representing the operator that has been assigned to the Incident.
 ## incidentID
 Unique ID atomatically assigned to every Incident.
+## kind
+Kind of the agent that created the incident.
 ## inciName
 Name given to the Incident by the agent that created it.
 ## description
